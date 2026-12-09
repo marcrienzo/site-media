@@ -34,9 +34,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </div>
 </section>
 <section style="padding:0 80px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px">
-<img src="m/993e044fa08836437a154a4a65d64662.jpg" alt="Game components: cards, counters and dice" style="width:100%;height:300px;object-fit:cover;display:block">
-<img src="m/d4be26fd61af9e0508dbb5cc2fdb9333.jpg" alt="Kids playing Bad Guy Nonsense" style="width:100%;height:300px;object-fit:cover;display:block">
-<img src="m/3be604030578e20f0806c0172d0338d5.jpg" alt="Bounty Hunter cards" style="width:100%;height:300px;object-fit:cover;display:block">
+<img loading="lazy" decoding="async" src="m/993e044fa08836437a154a4a65d64662.jpg" alt="Game components: cards, counters and dice" style="width:100%;height:300px;object-fit:cover;display:block">
+<img loading="lazy" decoding="async" src="m/d4be26fd61af9e0508dbb5cc2fdb9333.jpg" alt="Kids playing Bad Guy Nonsense" style="width:100%;height:300px;object-fit:cover;display:block">
+<img loading="lazy" decoding="async" src="m/3be604030578e20f0806c0172d0338d5.jpg" alt="Bounty Hunter cards" style="width:100%;height:300px;object-fit:cover;display:block">
 </section>
 <section style="padding:0 80px;display:flex;flex-direction:column;gap:26px">
 <div style="display:flex;align-items:center;gap:16px"><h2 class="an" style="font-size:46px">What players say</h2><div style="flex-grow:1;height:1px;background:#262626"></div></div>
@@ -70,7 +70,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </section>
 <section style="padding:0 80px">
 <div style="border:1px solid #262626;background:#0b0b0b;display:grid;grid-template-columns:520px minmax(0,1fr)">
-<img src="m/4fb878df26e9014c78fca8ebcd51ed5a.jpg" alt="Bad Guy Nonsense app, a game in play" style="width:520px;height:300px;object-fit:cover;display:block">
+<img loading="lazy" decoding="async" src="m/4fb878df26e9014c78fca8ebcd51ed5a.jpg" alt="Bad Guy Nonsense app, a game in play" style="width:520px;height:300px;object-fit:cover;display:block">
 <div style="padding:36px 40px;display:flex;flex-direction:column;gap:14px;justify-content:center">
 <span class="lbl">Play online</span>
 <h2 class="an" style="font-size:44px">Play in your browser</h2>
@@ -92,7 +92,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </div></section>
 <section style="padding:0 80px">
 <div style="border:1px solid #262626;display:flex;gap:28px;align-items:center;padding:24px">
-<img src="m/ccad86f4ad2ddbe1e9428faaa348917b.jpg" alt="The Old Man &amp; The Omnipotent, issue 1 cover" style="width:110px;height:auto;display:block">
+<img loading="lazy" decoding="async" src="m/ccad86f4ad2ddbe1e9428faaa348917b.jpg" alt="The Old Man &amp; The Omnipotent, issue 1 cover" style="width:110px;height:auto;display:block">
 <div style="display:flex;flex-direction:column;gap:10px">
 <span class="lbl">Also from Simple Tricks &amp; Nonsense</span>
 <div class="x" style="font-size:18px;color:#fff">The Old Man &amp; The Omnipotent</div>
@@ -102,4 +102,4 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </div>
 </section>
 </div>
-</body></html>
+<script>addEventListener('load',function(){document.querySelectorAll('img[style*="width:200%"]').forEach(function(im){var clip=im.parentElement,box=clip.parentElement;if(!box||box.dataset.w)return;box.dataset.w=1;var kids=[].slice.call(box.children),line=kids.filter(function(k){return /left:50%/.test(k.getAttribute('style')||'')});box.style.cursor='ew-resize';box.style.touchAction='pan-y';function set(x){var r=box.getBoundingClientRect(),p=Math.max(0,Math.min(1,(x-r.left)/r.width))*100;clip.style.width=p+'%';im.style.width=(10000/Math.max(p,0.01))+'%';line.forEach(function(l){l.style.left=p+'%'})}var down=false;box.addEventListener('pointerdown',function(e){down=true;set(e.clientX);try{box.setPointerCapture(e.pointerId)}catch(_){}});box.addEventListener('pointermove',function(e){if(down||e.pointerType==='mouse')set(e.clientX)});addEventListener('pointerup',function(){down=false})})});</script></body></html>
