@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width"><title>Sign-up block</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo:wdth,wght@62..125,100..900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#f2f2f2;text-decoration:none}a:hover{color:#fff}
+.x{font-stretch:125%;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.lbl{font-stretch:125%;font-weight:600;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#9a9a9a}
+.an{font-family:Anton,Impact,sans-serif;font-weight:400;color:#fff;margin:0;letter-spacing:.01em;line-height:.95;text-transform:uppercase}
+.btn{background:#d7141a;color:#fff;border:0;font-family:inherit;font-stretch:125%;font-weight:800;font-size:13px;letter-spacing:.12em;padding:15px 22px;display:inline-flex;align-items:center;gap:12px}
+.ghost{border:1px solid #555;color:#f2f2f2;font-stretch:125%;font-weight:800;font-size:13px;letter-spacing:.12em;padding:14px 22px;display:inline-flex;align-items:center;gap:12px}
+.fld{display:flex;align-items:stretch;height:58px;border:1px solid #444;background:rgba(0,0,0,.55)}
+.fld input{flex-grow:1;min-width:0;background:transparent;border:0;color:#fff;font-family:inherit;font-size:16px;padding:0 20px}
+.fld input::placeholder{color:#8a8a8a}
+.fld button{background:#d7141a;color:#fff;border:0;font-family:inherit;font-stretch:125%;font-weight:800;font-size:13px;letter-spacing:.14em;padding:0 24px;display:flex;align-items:center;gap:12px}
+.fine{font-size:12px;color:#8a8a8a;letter-spacing:.02em}
+.note{font-size:12px;color:#7a7a7a;letter-spacing:.02em}
+.sl{background:#141414;color:#8a8a8a;font-size:12px;display:flex;align-items:center;justify-content:center;text-align:center}
+</style>
+<style>body{background:#000}</style><script>(function(){function fit(){var z=Math.min(1,document.documentElement.clientWidth/1440)||1;document.body.style.zoom=z;var h=Math.ceil(document.body.scrollHeight*z);try{parent.postMessage({alt:1,h:h,page:location.pathname.split('/').pop()},'*')}catch(e){}}
+addEventListener('load',fit);addEventListener('resize',fit);setInterval(fit,1500);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(a&&a.getAttribute('href')==='#'){e.preventDefault();}});})();</script></head><body>
+
+<div style="width:1280px;height:900px;box-sizing:border-box;background:#000;font-family:Archivo,Arial,sans-serif;color:#d6d6d6;padding:56px 80px;display:flex;flex-direction:column;gap:30px">
+<div style="display:flex;align-items:center;gap:16px"><span class="lbl" style="color:#ff4d52">Sign-up</span><h1 class="an" style="font-size:40px">Sign-up blocks</h1><div style="flex-grow:1;height:1px;background:#262626"></div></div>
+<div class="note">Band: end of every page</div>
+<div style="border:1px solid #262626;border-top:2px solid #d7141a;background:#080808;padding:40px 44px;display:grid;grid-template-columns:minmax(0,1fr) 500px;gap:48px;align-items:center">
+<div style="display:flex;flex-direction:column;gap:12px">
+<span class="lbl">Updates from ST&amp;N</span>
+<h2 class="an" style="font-size:52px">Be the first to know.</h2>
+<p style="margin:0;font-size:16px;line-height:1.6;color:#bdbdbd;max-width:520px">New issues, launch dates, game news, tools, software and behind the scenes.</p>
+</div>
+<form style="display:flex;flex-direction:column;gap:12px">
+<div class="fld"><label for="s1" style="position:absolute;left:-9999px">Email</label><input id="s1" type="email" placeholder="Your email address"><button>SUBSCRIBE <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></button></div>
+<span class="fine">No spam. Unsubscribe any time.</span>
+</form>
+</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<div class="note">Inline: hero and project pages</div>
+<div style="background:#111;border:1px solid #1f1f1f;padding:34px;display:flex;flex-direction:column;gap:10px">
+<div class="fld"><label for="s2" style="position:absolute;left:-9999px">Email</label><input id="s2" type="email" placeholder="Your email address"><button>GET UPDATES <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></button></div>
+<span class="fine">Issue #1 news, launch dates and behind the scenes. No spam.</span>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<div class="note">After sign-up (replaces the form)</div>
+<div style="background:#111;border:1px solid #1f1f1f;padding:34px;display:flex;align-items:center;gap:18px">
+<div style="width:46px;height:46px;border-radius:50%;background:#d7141a;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#fff" stroke-width="2.4" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg></div>
+<div style="display:flex;flex-direction:column;gap:4px"><div class="x" style="font-size:16px;color:#fff">You're on the list</div><span class="fine">Watch your inbox for the first email from ST&amp;N.</span></div>
+</div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<div class="note">Compact: menu bar button and phone width</div>
+<div style="display:flex;gap:24px;align-items:center">
+<a href="#" class="btn" style="padding:11px 16px;font-size:12px">SUBSCRIBE</a>
+<div style="width:340px"><div class="fld" style="height:50px"><label for="s3" style="position:absolute;left:-9999px">Email</label><input id="s3" type="email" placeholder="Email"><button aria-label="Subscribe" style="padding:0 18px"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></button></div></div>
+</div>
+</div>
+</div>
+</body></html>
