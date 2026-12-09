@@ -19,7 +19,7 @@ a{color:#f2f2f2;text-decoration:none}a:hover{color:#fff}
 addEventListener('load',fit);addEventListener('resize',fit);setInterval(fit,1500);
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(a&&a.getAttribute('href')==='#'){e.preventDefault();}});})();</script></head><body>
 
-<div style="width:1440px;height:2931px;background:#000;font-family:Archivo,Arial,sans-serif;color:#d6d6d6">
+<div style="width:1440px;height:2851px;background:#000;font-family:Archivo,Arial,sans-serif;color:#d6d6d6">
 <header style="height:96px;display:flex;align-items:center;gap:30px;padding:0 56px;border-bottom:1px solid #1f1f1f">
 <a href="#" style="display:flex;flex-direction:column;line-height:1"><span class="x" style="font-size:19px;color:#fff;letter-spacing:.14em;margin-right:-.14em">MARC DOMINIC</span><span class="x" style="font-size:19px;display:flex;justify-content:space-between;background:#fff;color:#000;padding:3px 6px 2px;margin-top:3px;letter-spacing:0"><span>R</span><span>I</span><span>E</span><span>N</span><span>Z</span><span>O</span></span></a>
 <div style="flex-grow:1"></div>
@@ -56,7 +56,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <div style="background:#000;border:6px solid #000;line-height:0"><img loading="lazy" decoding="async" src="m/084c727d514d5a9e39180f4c5bdf48c4.jpg" alt="" style="width:455px;height:auto;display:block"></div>
 </div>
 </section>
-<section style="padding:0 56px 40px"><div style="display:flex;align-items:center;gap:16px;border-top:1px solid #262626;padding-top:22px"><span class="lbl">Trailer</span><a href="https://www.youtube.com/results?search_query=Rogue+One+2016+official+trailer" target="_blank" rel="noopener" style="color:#ff4d52;font-weight:700;font-size:14px">Official trailer: Rogue One ↗</a></div></section>
 <div style="height:70px"></div>
 </div>
 <script>(function(){
@@ -75,4 +74,10 @@ try{ if(typeof window!=='undefined' && !window.__wallPlay2){ window.__wallPlay2=
   setInterval(()=>{ if(off) return; vs.forEach(v=>{const r=v.getBoundingClientRect(); setRate(v); if(v.paused && r.bottom>0 && r.top<innerHeight && r.width>0) v.play().catch(()=>{})})},3000);
  }; setTimeout(run,600); } }catch(e){}
 })();</script>
-<script>addEventListener('load',function(){document.querySelectorAll('img[style*="width:200%"]').forEach(function(im){var clip=im.parentElement,box=clip.parentElement;if(!box||box.dataset.w)return;box.dataset.w=1;var kids=[].slice.call(box.children),line=kids.filter(function(k){return /left:50%/.test(k.getAttribute('style')||'')});box.style.cursor='ew-resize';box.style.touchAction='pan-y';function set(x){var r=box.getBoundingClientRect(),p=Math.max(0,Math.min(1,(x-r.left)/r.width))*100;clip.style.width=p+'%';im.style.width=(10000/Math.max(p,0.01))+'%';line.forEach(function(l){l.style.left=p+'%'})}var down=false;box.addEventListener('pointerdown',function(e){down=true;set(e.clientX);try{box.setPointerCapture(e.pointerId)}catch(_){}});box.addEventListener('pointermove',function(e){if(down||e.pointerType==='mouse')set(e.clientX)});addEventListener('pointerup',function(){down=false})})});</script></body></html>
+<script>addEventListener('load',function(){document.querySelectorAll('img[style*="width:200%"]').forEach(function(im){var clip=im.parentElement,box=clip.parentElement;if(!box||box.dataset.w)return;box.dataset.w=1;var kids=[].slice.call(box.children),line=kids.filter(function(k){return /left:50%/.test(k.getAttribute('style')||'')});box.style.cursor='ew-resize';box.style.touchAction='pan-y';function set(x){var r=box.getBoundingClientRect(),p=Math.max(0,Math.min(1,(x-r.left)/r.width))*100;clip.style.width=p+'%';im.style.width=(10000/Math.max(p,0.01))+'%';line.forEach(function(l){l.style.left=p+'%'})}var down=false;box.addEventListener('pointerdown',function(e){down=true;set(e.clientX);try{box.setPointerCapture(e.pointerId)}catch(_){}});box.addEventListener('pointermove',function(e){if(down||e.pointerType==='mouse')set(e.clientX)});addEventListener('pointerup',function(){down=false})})});</script><button id="animStop" type="button" style="position:fixed;right:18px;bottom:18px;z-index:9999;background:rgba(0,0,0,.82);color:#fff;border:1px solid #ff4d52;border-radius:999px;padding:9px 16px;font:600 13px/1 Inter,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer">Stop animations</button>
+<script>(function(){var P=HTMLMediaElement.prototype,play=P.play,b=document.getElementById('animStop'),off=false;try{off=localStorage.getItem('altAnimStop')==='1'}catch(e){}
+function vids(){return [].slice.call(document.querySelectorAll('video[autoplay],video[data-wall]'))}
+P.play=function(){if(off&&(this.autoplay||this.dataset.wall))return Promise.resolve();return play.apply(this,arguments)};
+function apply(){b.textContent=off?'Play animations':'Stop animations';vids().forEach(function(v){if(off)v.pause();else{var r=v.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)play.call(v).catch(function(){})}})}
+b.addEventListener('click',function(){off=!off;try{localStorage.setItem('altAnimStop',off?'1':'0')}catch(e){}apply()});
+apply();addEventListener('load',apply)})();</script></body></html>
