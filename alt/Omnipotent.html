@@ -25,6 +25,8 @@ a{color:#f2f2f2;text-decoration:none}a:hover{color:#fff}
 .mdr-s{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .mdr-s::after{content:"";position:absolute;top:0;bottom:0;left:0;width:30%;background:linear-gradient(100deg,rgba(255,122,26,0),rgba(255,122,26,.35),rgba(255,210,59,.35),rgba(61,255,138,.3),rgba(34,195,255,.35),rgba(122,60,255,.35),rgba(122,60,255,0));animation:mdrSheen 7s ease-in-out infinite}
 
+.sweep{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.16) 48%,rgba(255,255,255,.04) 52%,transparent 60%);background-size:300% 100%;animation:sweep 7s ease-in-out infinite}
+@keyframes sweep{0%,55%{background-position:130% 0}100%{background-position:-30% 0}}
 </style>
 <style>body{background:#000;margin:0}body>div{margin-left:auto!important;margin-right:auto!important}</style><script>(function(){function fit(){var z=Math.min(1,document.documentElement.clientWidth/1440)||1;document.body.style.zoom=z;var h=Math.ceil(document.body.scrollHeight*z);try{parent.postMessage({alt:1,h:h,page:location.pathname.split('/').pop()},'*')}catch(e){}}
 addEventListener('DOMContentLoaded',fit);addEventListener('load',fit);addEventListener('resize',fit);setInterval(fit,1500);
@@ -50,7 +52,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <div class="reg" style="right:24px;bottom:24px;border-width:0 1px 1px 0"></div>
 <div style="display:grid;grid-template-columns:430px minmax(0,1fr) 440px;gap:24px;align-items:start">
 <div style="display:flex;flex-direction:column;gap:12px;padding-top:34px">
-<a href="#" class="hz" style="display:block;width:430px;height:660px;border:4px solid #000;box-shadow:0 0 0 1px #fff,0 24px 60px rgba(0,0,0,.6);box-sizing:border-box;overflow:hidden;background:#000"><img src="m/ccad86f4ad2ddbe1e9428faaa348917b.jpg" alt="The Old Man &amp; The Omnipotent, issue 1 cover" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+<a href="#" class="hz" style="display:block;width:430px;height:660px;border:4px solid #000;box-shadow:0 0 0 1px #fff,0 24px 60px rgba(0,0,0,.6);box-sizing:border-box;overflow:hidden;background:#000;position:relative"><img src="m/ccad86f4ad2ddbe1e9428faaa348917b.jpg" alt="The Old Man &amp; The Omnipotent, issue 1 cover" style="width:100%;height:100%;object-fit:cover;display:block"><div class="sweep"></div></a>
 <div style="display:flex;justify-content:space-between;align-items:center"><span class="lbl" style="color:#d6d6d6">Issue #1</span><span class="lbl">First epic issue</span></div>
 </div>
 <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px">
@@ -72,7 +74,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <img src="m/1a58cba9dc7af7072193aa372469a02f.png" alt="" style="width:130px;height:auto;display:block;margin-top:-62px;position:relative;z-index:2;filter:drop-shadow(0 4px 10px rgba(0,0,0,.7))">
 </div>
 <div style="display:flex;flex-direction:column;padding-top:60px">
-<img loading="lazy" decoding="async" src="m/86d741badf00408032d0d9cc710b100d.png" alt="NerdCandy Comics" style="width:440px;height:620px;object-fit:contain;display:block;filter:drop-shadow(0 18px 40px rgba(0,0,0,.6))">
+<div style="position:relative;width:440px;height:620px"><img loading="lazy" decoding="async" src="m/86d741badf00408032d0d9cc710b100d.png" alt="NerdCandy Comics" style="width:440px;height:620px;object-fit:contain;display:block;filter:drop-shadow(0 18px 40px rgba(0,0,0,.6))"><div class="sweep" style="animation-delay:2.2s;-webkit-mask:url(m/86d741badf00408032d0d9cc710b100d.png) center/contain no-repeat;mask:url(m/86d741badf00408032d0d9cc710b100d.png) center/contain no-repeat"></div></div>
 </div>
 </div>
 </section>
