@@ -71,6 +71,7 @@ try{ if(typeof window!=='undefined' && !window.__wallPlay2){ window.__wallPlay2=
   const paint=()=>{ b.innerHTML=(off?'<svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg>Play animation':'<svg width="10" height="10" viewBox="0 0 10 10"><rect x="1" y="1" width="3" height="8" fill="currentColor"/><rect x="6" y="1" width="3" height="8" fill="currentColor"/></svg>Stop animation'); b.setAttribute('aria-pressed',off?'true':'false'); b.style.background=off?'transparent':'rgba(215,20,26,.14)'; b.style.borderColor=off?'#555':'#d7141a'; b.style.color=off?'#bbb':'#fff'; b.style.boxShadow=off?'none':'0 0 12px rgba(215,20,26,.45)'; };
   b.onclick=()=>{ off=!off; try{localStorage.setItem('mr_anim_off',off?'1':'0')}catch(e){} vs.forEach(v=>{ if(off) v.pause(); else if(vis.has(v)) v.play().catch(()=>{}); }); paint(); };
   paint(); if(!b.isConnected) document.body.appendChild(b);
+  vs.forEach(v=>{ if(v.controls||v.closest('a,button,[onclick]')) return; v.style.cursor='pointer'; v.addEventListener('click',e=>{e.preventDefault(); b.onclick();}); });
   setInterval(()=>{ if(off) return; vs.forEach(v=>{const r=v.getBoundingClientRect(); setRate(v); if(v.paused && r.bottom>0 && r.top<innerHeight && r.width>0) v.play().catch(()=>{})})},3000);
  }; setTimeout(run,600); } }catch(e){}
 })();</script>
